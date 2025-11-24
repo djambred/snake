@@ -1,0 +1,22 @@
+# Flask and extensions
+Flask==3.0.0
+Flask-SQLAlchemy==3.1.1
+Flask-Admin==1.6.1
+Flask-Login==0.6.3
+Flask-WTF==1.2.1
+WTForms==3.1.1
+
+# Database
+SQLAlchemy==2.0.25
+psycopg2-binary==2.9.9
+
+# Security
+Flask-Bcrypt==1.0.1
+python-dotenv==1.0.0
+
+# Utils
+python-dateutil==2.8.2
+email-validator==2.1.0.post1
+
+# Charts and visualization
+Flask-Moment==1.0.5
